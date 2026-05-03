@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  height: 100%;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+
+body {
+  background: linear-gradient(135deg, #4f46e5, #9333ea, #ec4899);
+  color: white;
+  font-family: 'Vazirmatn', system-ui, sans-serif;
+}
+
+button {
+  font-family: inherit;
+}
